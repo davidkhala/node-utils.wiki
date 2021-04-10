@@ -1,2 +1,2 @@
 ## Notes
-- [Discourage arrow function] https://mochajs.org/#arrow-functions
+- [Discourage arrow function](https://mochajs.org/#arrow-functions)
