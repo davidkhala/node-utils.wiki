@@ -6,3 +6,11 @@
 - References
   - https://developer.okta.com/blog/2019/06/18/command-line-app-with-nodejs
   - https://stackoverflow.com/questions/18193953/waiting-for-user-to-enter-input-in-node-js/50890409
+
+### Regular Expression (Regex)
+- If you need to know if a string matches a regular expression [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp), use [RegExp.prototype.test()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test).
+- If you only want the first match found, you might want to use [RegExp.prototype.exec()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/exec) instead.
+- If you want to obtain capture groups and the global flag is set, you need to use [RegExp.prototype.exec()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/exec) or [String.prototype.matchAll()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/matchAll) instead.
+- [String.prototype.match()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/match) won't return groups if the /.../g flag is set. However, you can still use [String.prototype.matchAll()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/matchAll) to get all matches.
+- If you want to match a repeated pattern (e.g. substring) but don't want to have it in captured group, use [Non-capturing-group syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Non-capturing_group)
+  - `(?:pattern)`
