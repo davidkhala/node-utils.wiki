@@ -1,5 +1,5 @@
-### When to use classic function or arrow function
-- [In module export](https://stackoverflow.com/questions/39582318/export-const-arrow-function-or-basic-function)
+- [require('node:fs') vs require('fs')](https://blog.csdn.net/weixin_43575775/article/details/129615669)
+- [When to use classic function or arrow function](https://stackoverflow.com/questions/39582318/export-const-arrow-function-or-basic-function)
 
 ### Build CLI binary by nodejs
 - use shebang `#!/usr/bin/env node` in nodejs source code
