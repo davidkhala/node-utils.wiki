@@ -1,7 +1,9 @@
 - [require('node:fs') vs require('fs')](https://blog.csdn.net/weixin_43575775/article/details/129615669)
 - [When to use classic function or arrow function](https://stackoverflow.com/questions/39582318/export-const-arrow-function-or-basic-function)
 - [assert] to assert a value should be null, use `assert.ifError(value)`
-
+- [Optional_chaining](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining)
+  -  `obj?.propKey` is allowed if obj is undefined
+  - Introduced in nodejs 14
 ### Build CLI binary by nodejs
 - use shebang `#!/usr/bin/env node` in nodejs source code
 - References
