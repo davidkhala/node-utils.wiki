@@ -9,6 +9,7 @@
 - References
   - https://developer.okta.com/blog/2019/06/18/command-line-app-with-nodejs
   - https://stackoverflow.com/questions/18193953/waiting-for-user-to-enter-input-in-node-js/50890409
+- To skip prerequisite of nodejs installation, use [nexe](https://github.com/nexe/nexe)
 
 ### Regular Expression (Regex)
 - If you need to know if a string matches a regular expression [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp), use [RegExp.prototype.test()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test).
