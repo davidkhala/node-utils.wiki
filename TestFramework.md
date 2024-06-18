@@ -15,6 +15,10 @@
 - It takes care both nodejs and typescript
 - It is widely used in Meta
  
+# [supertest](https://www.npmjs.com/package/supertest)
+HTTP assertions
+- powered by [superagent](http://github.com/ladjs/superagent).
+
 
 ## Notes
 - Replace `assert.equal` with `assert.strictEqual`
