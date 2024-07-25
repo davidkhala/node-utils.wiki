@@ -3,5 +3,6 @@
 - `compressing`
 - `archiver` + `unzip`
 
-## Known issues
-- https://github.com/davidkhala/node-utils/issues/11
+And the final winner is npm `tar`
+
+- related issue: https://github.com/davidkhala/node-utils/issues/11
