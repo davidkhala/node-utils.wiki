@@ -6,6 +6,7 @@
 ## Why not mocha
 - `ts-mocha` is not recognized by Webstorm
 - No simple way to configure for mocha test framework for Typescript
+- https://github.com/davidkhala/ts-template/issues/1
 # JEST
 - default test folder: `__tests__`. see in https://jestjs.io/docs/configuration#testregex-string--arraystring
 - [ECMAScript Modules is disabled by default](https://jestjs.io/docs/ecmascript-modules)
