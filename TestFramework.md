@@ -11,6 +11,8 @@
 - [ECMAScript Modules is disabled by default](https://jestjs.io/docs/ecmascript-modules)
   - under Preview (06-Apr-2023)
 
+# ViTest
+- https://github.com/vitest-dev/vitest
 ## Why Jest
 - It takes care both nodejs and typescript
 - It is widely used in Meta
