@@ -1,4 +1,3 @@
-# hono
 Hono was not designed for Node.js at first. But with a [Node.js Adapter](https://github.com/honojs/node-server) it can run on Node.js as well.
 
 ## Hono Stack
