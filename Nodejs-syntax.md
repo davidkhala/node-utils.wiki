@@ -3,7 +3,9 @@
 - [assert] to assert a value should be null, use `assert.ifError(value)`
 - [Optional_chaining](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining)
   -  `obj?.propKey` is allowed if obj is undefined
-  - Introduced in nodejs 14
+  - Introduced in Nodejs 14
+- [support for .env files](https://nodejs.org/dist/latest-v20.x/docs/api/cli.html#--env-fileconfig).
+  - Experimental in Node.js 20 
 ### Build CLI binary by nodejs
 - use shebang `#!/usr/bin/env node` in nodejs source code
 - References
