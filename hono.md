@@ -1,1 +1,0 @@
-https://github.com/davidkhala/hono-template/wiki/hono
