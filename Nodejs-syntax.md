@@ -21,4 +21,6 @@
 - If you want to match a repeated pattern (e.g. substring) but don't want to have it in captured group, use [Non-capturing-group syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Non-capturing_group)
   - `(?:pattern)`
 - Most of the regular expression engines use backtracking to try all possible execution paths of the regular expression when evaluating an input, in some cases it can cause performance issues, called **catastrophic backtracking** situations. In the worst case, the complexity of the regular expression is exponential in the size of the input, this means that a small carefully-crafted input (like 20 chars) can trigger catastrophic backtracking and cause a denial of service of the application. Super-linear regex complexity can lead to the same impact too with, in this case, a large carefully-crafted input (thousands chars).
-
+# [Running TypeScript Natively](https://nodejs.org/en/learn/typescript/run-natively#running-typescript-natively)
+You can write code that's valid TypeScript directly in Node.js without the need to transpile it first.
+> From v23.6.0 onwards, type stripping is enabled by default 
