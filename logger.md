@@ -7,4 +7,6 @@
 - not to upgrade to winston 3: hard to configured to same behavior as winston 2 
 
 ## Deprecated
-- `simple-node-logger`: dependency `util.isDate` has been removed from nodejs
+`simple-node-logger`
+- dependency `util.isDate` has been removed from nodejs
+- no updates since Aug 12, 2021
