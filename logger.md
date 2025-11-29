@@ -5,3 +5,6 @@
 
 ## Options: winston
 - not to upgrade to winston 3: hard to configured to same behavior as winston 2 
+
+## Deprecated
+- `simple-node-logger`: dependency `util.isDate` has been removed from nodejs
